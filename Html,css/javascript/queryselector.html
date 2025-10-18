@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assalam</title>
+        <script>
+        function Assalam() {
+            const heading = document.querySelector('h1');
+                if (document.querySelector('h1').innerHTML === 'Assalamualaikum'){
+                    document.querySelector('h1').innerHTML = 'Walaikumassalam';
+                } else {
+                    document.querySelector('h1').innerHTML = 'Assalamualaikum';
+                }
+        }
+        </script>
+</head>
+<body>
+    <h1>Assalamualaikum</h1>
+    <button onclick="Assalam()">Click Me</button>
+</body>
+</html>
